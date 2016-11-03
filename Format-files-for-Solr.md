@@ -46,7 +46,7 @@ for file in *.xml; do
  echo "<field name='id'>$newVar</field>" | cat - $file > temp && mv temp $file; newVar=$(($newVar + 1 )); done
 
 
-***7. Open 'add' and 'doc' tags ***
+***7. Open 'add' and 'doc' tags***
 
 for file in *.xml; do
 echo "<add><doc>" | cat - $file > temp && mv temp $file; done
